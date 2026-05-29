@@ -13,7 +13,7 @@ class UploadProvider with ChangeNotifier {
   bool get isBulkUploading => _isBulkUploading;
 
   Future<void> pickAndUpload() async {
-    FilePickerResult? result = await FilePicker().pickFiles(
+    FilePickerResult? result = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: ['pdf'],
       allowMultiple: true,
@@ -21,7 +21,10 @@ class UploadProvider with ChangeNotifier {
 
     if (result == null) return;
 
-    List<File> files = result.files.map((file) => File(file.path!)).toList();
+    final files = result.files
+        .where((file) => file.path != null)
+        .map((file) => (file: File(file.path!), name: file.name))
+        .toList();
 
     if (files.length > 3) {
       _isBulkUploading = true;
@@ -31,11 +34,11 @@ class UploadProvider with ChangeNotifier {
     for (var file in files) {
       final task = UploadTask(
         id: DateTime.now().millisecondsSinceEpoch.toString(),
-        filename: file.path.split('/').last,
+        filename: file.name,
       );
       _tasks.add(task);
       notifyListeners();
-      _startUpload(task, file);
+      _startUpload(task, file.file);
     }
   }
 

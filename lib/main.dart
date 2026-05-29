@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:file_picker/file_picker.dart';
 import 'package:document_management_app/theme/app_theme.dart';
 import 'package:document_management_app/providers/upload_provider.dart';
 import 'package:document_management_app/providers/document_provider.dart';
