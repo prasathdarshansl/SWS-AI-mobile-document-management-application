@@ -1,0 +1,16 @@
+Analyzing document_management_app...                            
+
+   info - The prefix 'IO' isn't a lower_case_with_underscores identifier - lib\providers\notification_provider.dart:4:60 - library_prefixes
+   info - Don't invoke 'print' in production code - lib\providers\notification_provider.dart:74:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\notification_provider.dart:89:7 - avoid_print
+   info - The private field _tasks could be 'final' - lib\providers\upload_provider.dart:9:20 - prefer_final_fields
+  error - The getter 'platform' isn't defined for the type 'FilePicker' - lib\providers\upload_provider.dart:16:49 - undefined_getter
+warning - The operand can't be 'null', so the condition is always 'true' - lib\providers\upload_provider.dart:22:16 - unnecessary_null_comparison
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:37:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:39:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:174:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:195:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\notification_screen.dart:49:79 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\notification_screen.dart:52:86 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\theme\app_theme.dart:31:18 - argument_type_not_assignable
+
